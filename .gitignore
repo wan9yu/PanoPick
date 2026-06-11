@@ -1,0 +1,10 @@
+# Internal docs — never uploaded
+internal/
+
+# OS
+.DS_Store
+
+# Build artifacts
+dist/
+*.egg-info/
+__pycache__/

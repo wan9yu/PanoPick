@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "panoglean"
+version = "0.0.1"
+description = "AI photographer for 360° videos — finds the best moments and angles, exports ready-to-share photos. Works with Insta360, GoPro Max, any equirectangular MP4."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [{ name = "Wang Yu", email = "wangyu@go2imagination.com" }]
+keywords = ["360", "panorama", "equirectangular", "video", "photography", "insta360", "gopro"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics :: Capture",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.urls]
+Homepage = "https://github.com/wan9yu/panoglean"
+Repository = "https://github.com/wan9yu/panoglean"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/panoglean"]
